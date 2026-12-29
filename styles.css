@@ -355,64 +355,30 @@ html[lang="ar"] .sec-title h2 { font-size: clamp(1.45rem, 2.6vw, 1.95rem); font-
   opacity: 0.7;
 }
 
-/* ---------- 02. About ---------- */
-.about-grid { display: grid; grid-template-columns: 1fr 1.08fr; gap: 40px; align-items: start; }
-.about-text p { margin-bottom: 16px; color: var(--body); }
-.about-text strong { color: var(--teal); font-weight: 600; }
-
-.facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
-.fact {
-  border: 1px solid var(--line); background: var(--surface);
-  padding: 13px 15px; border-inline-start: 3px solid var(--teal);
+/* ---------- Impact & About ---------- */
+.about-grid {
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(290px, 1fr);
+  gap: clamp(24px, 4vw, 48px);
 }
+.about-text { display: grid; gap: 12px; color: var(--body); }
+.about-text strong { color: var(--teal); font-weight: 600; }
+.facts {
+  display: grid; padding: 4px 20px; background: var(--surface);
+  border: 1px solid var(--line); border-inline-start: 3px solid var(--teal);
+}
+.fact { display: grid; align-content: center; padding: 12px 0; }
+.fact + .fact { border-top: 1px solid var(--line); }
 .fact .k {
-  display: block; font-family: var(--font-mono); font-size: 10.5px;
-  letter-spacing: 1px; color: var(--dim); margin-bottom: 4px;
+  display: block; font-family: var(--font-mono); font-size: 12px;
+  letter-spacing: 1px; color: var(--teal); margin-bottom: 3px;
 }
 html[lang="ar"] .fact .k { letter-spacing: 0; }
-.fact .v { font-size: 15px; font-weight: 600; color: var(--text); }
+.fact .v { font-size: 16px; font-weight: 600; color: var(--text); }
 
-/* Terminal stays dark in both themes for crisp contrast */
-.term {
-  background: #0b1220; border: 2px solid #1e293b; color: #cbd5e1;
-  box-shadow: 6px 6px 0 rgba(15, 118, 110, 0.35);
-  overflow: hidden; direction: ltr; text-align: left;
-}
-.term-head {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 10px 14px; background: #111a2e; border-bottom: 1px solid #1e293b;
-}
-.term-head .dots { display: flex; gap: 7px; }
-.term-head .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
-.term-head .dots i:nth-child(1) { background: #ef4444; }
-.term-head .dots i:nth-child(2) { background: #f59e0b; }
-.term-head .dots i:nth-child(3) { background: #22c55e; }
-.term-title { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94a3b8; }
-.term-spacer { width: 44px; }
-.term-body {
-  padding: 18px 18px 20px; font-family: 'JetBrains Mono', monospace; font-size: 12.2px; line-height: 1.75;
-}
-.t-cmd { color: #f8fafc; margin-top: 10px; }
-.t-cmd:first-child { margin-top: 0; }
-.t-ps { color: #2dd4bf; margin-right: 7px; font-weight: 700; }
-.t-out { color: #cbd5e1; margin-bottom: 6px; }
-.t-table {
-  font-family: 'JetBrains Mono', monospace; font-size: 11.4px; line-height: 1.7;
-  color: #cbd5e1; overflow-x: auto; margin: 4px 0 10px;
-}
-.t-hdr { color: #64748b; }
-.t-ok { color: #34d399; font-weight: 600; }
-.t-sky { color: #38bdf8; }
-.t-teal { color: #2dd4bf; }
-.t-amber { color: #f59e0b; }
-.t-violet { color: #a78bfa; }
-.t-blink { color: #2dd4bf; animation: blink 1s steps(2) infinite; }
-
-/* ---------- 03. Impact ---------- */
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 34px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
 .stat {
   position: relative; background: var(--surface); border: 1px solid var(--line);
-  padding: 24px 18px; overflow: hidden;
+  padding: 18px 16px; overflow: hidden;
   transition: border-color 0.2s, transform 0.2s;
 }
 .stat:hover { border-color: var(--teal); transform: translateY(-3px); }
@@ -768,6 +734,9 @@ html[lang="ar"] .tl-date { letter-spacing: 0; }
   .pname, .role, .hero-ctas, .chips, .quick-contact, .social-links { justify-content: center; }
   .tag { margin-inline: auto; }
   .about-grid, .skills-grid { grid-template-columns: 1fr; }
+  .about-grid { gap: 18px; }
+  .facts { grid-template-columns: repeat(2, 1fr); column-gap: 20px; }
+  .fact:nth-child(2) { border-top: 0; }
   .cards { grid-template-columns: repeat(2, 1fr); }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .road { grid-template-columns: repeat(3, 1fr); row-gap: 24px; }
@@ -819,6 +788,9 @@ html[lang="ar"] .tl-date { letter-spacing: 0; }
   .pname .glyph { grid-template-columns: repeat(5, 5px); grid-template-rows: repeat(5, 5px); gap: 1.5px; }
   .pname .glyph b { width: 5px; height: 5px; }
   .cards, .facts { grid-template-columns: 1fr; }
+  .facts { padding-inline: 14px; }
+  .fact { padding: 9px 0; }
+  .fact:nth-child(2) { border-top: 1px solid var(--line); }
   .road { grid-template-columns: repeat(2, 1fr); }
 }
 
