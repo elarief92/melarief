@@ -1,10 +1,10 @@
 /* ==========================================================================
-   Configuration — update these links when ready to publish
+   Portfolio configuration
    ========================================================================== */
 const PROFILE_CONFIG = {
   email: 'Mohamed.elarief28@gmail.com',
-  linkedinUrl: '', // e.g. 'https://www.linkedin.com/in/your-handle/'
-  githubUrl: '',   // e.g. 'https://github.com/your-username'
+  linkedinUrl: 'https://www.linkedin.com/in/mshaabanelarief/',
+  githubUrl: 'https://github.com/elarief92',
   photoUrl: 'Photo.jpg'
 };
 
@@ -89,6 +89,9 @@ function renderHeroName(lang) {
    ========================================================================== */
 const I18N = {
   en: {
+    download_cv: 'Download CV',
+    cloud_study: 'GCP & OCI — knowledge / currently studying',
+    gitops_study: 'Currently learning Argo CD & GitOps',
     brand: 'ELARIEF',
     nav_contact: 'contact',
     nav_pipeline: 'how I ship',
@@ -103,17 +106,17 @@ const I18N = {
     hero_prompt: "> hello, world. I'm",
     headline: 'SENIOR DEVOPS ENGINEER | CLOUD & DEVSECOPS',
     hero_fullname: 'Mohamed Shaaban Elarief',
-    hero_tag: 'I build <strong>reusable Jenkins pipelines</strong>, automate cloud infrastructure with Terraform and Ansible, and run production Kubernetes clusters on Azure and AWS.',
+    hero_tag: 'I build <strong>reusable Jenkins pipelines</strong>, automate cloud infrastructure with Terraform and Ansible, and run production Kubernetes clusters on Azure.',
     hero_cta_work: 'view projects ↓',
-    chip_k8s: 'kubernetes · aks · eks',
+    chip_k8s: 'kubernetes · aks',
     chip_sec: 'devsecops · sbom',
     chip_cicd: 'ci/cd · shared libs',
-    chip_cloud: 'azure · aws · oci',
+    chip_cloud: 'azure · aws',
     chip_loc: 'riyadh, ksa',
     sec_about: 'impact & about',
     about_p1: 'I’m a <strong>Senior DevOps and Cloud Engineer</strong> based in Riyadh with <strong>9+ years in IT</strong>. I help development teams release software safely by giving them a consistent way to build, test, deploy and roll back changes.',
     about_p2: 'At Tawuniya, I build <strong>Jenkins Shared Libraries</strong> for Java, .NET and Node.js applications. I integrate SonarQube into CI/CD pipelines so teams can catch exposed secrets and vulnerable dependencies before release and generate a software bill of materials (SBOM).',
-    about_p3: 'I use <strong>Terraform</strong> to provision Kubernetes clusters on Azure (AKS) and AWS (EKS), and <strong>Ansible</strong> to configure environments. My work also spans Red Hat OpenShift, Oracle Cloud and hybrid environments, drawing on my background in Linux, Windows and virtualization.',
+    about_p3: 'I use <strong>Terraform</strong> to provision Kubernetes clusters on Azure (AKS), and <strong>Ansible</strong> to configure environments. My work also spans Red Hat OpenShift and hybrid environments, drawing on my background in Linux, Windows and virtualization.',
     fact_role_k: 'ROLE',
     fact_role_v: 'Senior DevOps · DevSecOps',
     fact_focus_k: 'FOCUS',
@@ -124,8 +127,8 @@ const I18N = {
     fact_lang_v: 'Arabic (Native) · English',
     stat_1: 'years in IT, cloud & DevOps',
     stat_2: 'industry certifications earned',
-    stat_3: 'cloud platforms (Azure · AWS · OCI · GCP)',
-    stat_4: 'K8s platforms (AKS · EKS · OpenShift)',
+    stat_3: 'cloud platforms (Azure · AWS)',
+    stat_4: 'K8s platforms (AKS · OpenShift)',
     cap1_t: 'CI/CD & Shared Libraries',
     cap1_d: 'Build reusable Jenkins pipelines and Azure DevOps workflows for web applications, APIs, Flutter apps, and VM workloads. Integrate Git, Bitbucket, Jira, and Nexus for release traceability.',
     cap1_o: '→ standardized build, deploy & rollback workflows',
@@ -133,7 +136,7 @@ const I18N = {
     cap2_d: 'SonarQube Enterprise & Advanced Security administration: SAST, SCA, secrets detection, taint analysis, PR validation, license compliance, and SBOMs.',
     cap2_o: '→ security embedded before production release',
     cap3_t: 'Kubernetes & Containers',
-    cap3_d: 'Provision AKS and EKS, deploy with Docker and Helm, and support workloads on Kubernetes and OpenShift. Use NGINX Ingress, rolling updates, and health probes to operate applications.',
+    cap3_d: 'Provision AKS, deploy with Docker and Helm, and support workloads on Kubernetes and OpenShift. Use NGINX Ingress, rolling updates, and health probes to operate applications.',
     cap3_o: '→ reliable, portable container orchestration',
     cap4_t: 'Infrastructure as Code',
     cap4_d: 'Provision Azure and AWS infrastructure with Terraform, manage configuration with Ansible, and integrate Azure Key Vault with AKS using managed identities and the Secrets Store CSI Driver.',
@@ -175,7 +178,7 @@ const I18N = {
     exp3_date: 'AUG 2023 — MAY 2024',
     exp3_role: 'Senior Platform Engineer – Senior Cloud Engineer',
     exp3_org: 'B.Tech / blabs',
-    exp3_b1: "Automated provisioning and management of Azure and AWS infrastructure using Terraform, including AKS and EKS clusters.",
+    exp3_b1: 'Automated Azure and AWS infrastructure provisioning and management with Terraform, including AKS clusters on Azure.',
     exp3_b2: "Managed application deployments on AKS and Red Hat OpenShift and developed Jenkins CI/CD pipelines across environments.",
     exp3_b3: "Administered Nutanix HCI clusters through Prism, covering compute, storage, networking, cluster health, data protection, and disaster recovery across sites.",
     exp3_b4: "Administered Microsoft 365, Exchange Online, SharePoint, Teams, and Intune with hybrid SCCM integration.",
@@ -211,9 +214,9 @@ const I18N = {
     p2_t: 'Mobile CI/CD for Three App Stores & AKS Automation',
     badge_seu: 'SEU',
     p2_d: 'I automated Flutter builds, signing, and publishing to the Apple App Store, Google Play, and Huawei AppGallery. I also provisioned AKS with Terraform and configured environments with Ansible.',
-    p3_t: 'Multi-Cloud Kubernetes & Hybrid HCI',
+    p3_t: 'Cloud Infrastructure, Kubernetes & Hybrid HCI',
     badge_btech: 'B.Tech / blabs',
-    p3_d: 'Automated Azure & AWS provisioning (AKS & EKS) using Terraform, operated Red Hat OpenShift app deployments, administered Nutanix Prism HCI clusters with cross-site disaster recovery, and tracked availability via Datadog.',
+    p3_d: 'I used Terraform to provision Azure and AWS infrastructure, including AKS clusters on Azure. I deployed applications on Red Hat OpenShift, managed Nutanix Prism HCI clusters with cross-site disaster recovery, and monitored availability with Datadog.',
     p4_t: 'Enterprise Virtualization, Backup & Network Core',
     badge_ent: 'Multi-Site',
     p4_d: 'Engineered resilient VMware vSphere/vCenter clusters (HA, DRS, Fault Tolerance), Dell EMC Data Domain & QNAP storage backed by Veeam, FortiGate firewalls across HQ/call centers, and passive network connectivity.',
@@ -223,8 +226,8 @@ const I18N = {
     st1_s: 'CCNA · MCSA · VCP',
     st2_t: 'Hybrid & HCI',
     st2_s: 'NCA · NCP-MCI',
-    st3_t: 'Multi-Cloud',
-    st3_s: 'AZ-104 · AWS · OCI',
+    st3_t: 'Cloud certifications',
+    st3_s: 'AZ-104 · AWS',
     st4_t: 'Architecture & K8s',
     st4_s: 'AZ-305 · CKA',
     st5_t: 'DevSecOps',
@@ -237,6 +240,9 @@ const I18N = {
     copied_msg: 'Email copied to clipboard!'
   },
   ar: {
+    download_cv: 'تحميل السيرة الذاتية',
+    cloud_study: 'GCP وOCI — معرفة نظرية / قيد الدراسة حالياً',
+    gitops_study: 'أتعلّم حالياً Argo CD وGitOps',
     brand: 'العريف',
     nav_contact: 'تواصل',
     nav_pipeline: 'آلية التسليم',
@@ -251,17 +257,17 @@ const I18N = {
     hero_prompt: '> أهلاً بك، أنا',
     headline: 'مهندس DevOps أول | الحوسبة السحابية وDevSecOps',
     hero_fullname: 'محمد شعبان العريف',
-    hero_tag: 'مهندس أول متخصّص في بناء <strong>منصات CI/CD والسحابة الآمنة</strong> — مكتبات Jenkins المشتركة، وأتمتة DevSecOps (SAST · SCA · SBOM)، وTerraform وAnsible، وإدارة Kubernetes عبر Azure وAWS وOCI وOpenShift.',
+    hero_tag: 'مهندس أول متخصّص في بناء <strong>منصات CI/CD والسحابة الآمنة</strong> — مكتبات Jenkins المشتركة، وأتمتة DevSecOps (SAST · SCA · SBOM)، وTerraform وAnsible، وإدارة Kubernetes على Azure وOpenShift.',
     hero_cta_work: 'استعرض أعمالي ↓',
-    chip_k8s: 'kubernetes · aks · eks',
+    chip_k8s: 'kubernetes · aks',
     chip_sec: 'devsecops · sbom',
     chip_cicd: 'ci/cd · shared libs',
-    chip_cloud: 'azure · aws · oci',
+    chip_cloud: 'azure · aws',
     chip_loc: 'الرياض، السعودية',
     sec_about: 'الأثر ونبذة عني',
     about_p1: 'أنا <strong>مهندس أول في DevOps والحوسبة السحابية</strong> مقيم في الرياض، ولديّ <strong>أكثر من 9 سنوات من الخبرة في تقنية المعلومات</strong>. أساعد فرق التطوير على إصدار البرمجيات بأمان من خلال توحيد خطوات البناء والاختبار والنشر والعودة إلى الإصدار السابق.',
     about_p2: 'في التعاونية، أطوّر <strong>مكتبات Jenkins مشتركة</strong> لتطبيقات Java و.NET وNode.js. أدمج SonarQube في خطوط CI/CD لاكتشاف الأسرار المكشوفة والثغرات في المكتبات البرمجية قبل الإصدار، وإنشاء قائمة مكوّنات البرمجيات (SBOM).',
-    about_p3: 'استخدمت <strong>Terraform وAnsible</strong> لأتمتة إنشاء البنية التحتية السحابية وتهيئتها، بما فيها عناقيد Kubernetes على Azure ‏(AKS) وAWS ‏(EKS). وتشمل خبرتي أيضاً Red Hat OpenShift وOracle Cloud والبيئات الهجينة، مستفيداً من خبرتي في إدارة Linux وWindows والمحاكاة الافتراضية.',
+    about_p3: 'استخدمت <strong>Terraform وAnsible</strong> لأتمتة إنشاء البنية التحتية السحابية وتهيئتها، بما فيها عناقيد Kubernetes على Azure (AKS). وتشمل خبرتي أيضاً Red Hat OpenShift والبيئات الهجينة، مستفيداً من خبرتي في إدارة Linux وWindows والمحاكاة الافتراضية.',
     fact_role_k: 'المسمّى',
     fact_role_v: 'مهندس DevOps وDevSecOps أول',
     fact_focus_k: 'التركيز',
@@ -272,8 +278,8 @@ const I18N = {
     fact_lang_v: 'العربية (لغة أم) · الإنجليزية',
     stat_1: 'سنوات خبرة في IT والسحابة وDevOps',
     stat_2: 'شهادة مهنية معتمدة',
-    stat_3: 'منصات سحابية (Azure · AWS · OCI · GCP)',
-    stat_4: 'منصات Kubernetes (AKS · EKS · OpenShift)',
+    stat_3: 'منصات سحابية (Azure · AWS)',
+    stat_4: 'منصات Kubernetes (AKS · OpenShift)',
     cap1_t: 'CI/CD والمكتبات المشتركة',
     cap1_d: 'أبني خطوط Jenkins قابلة لإعادة الاستخدام ومسارات Azure DevOps لتطبيقات الويب وواجهات API وتطبيقات Flutter والأجهزة الافتراضية، وأربط Git وBitbucket وJira وNexus لتتبّع الإصدارات.',
     cap1_o: '← توحيد عمليات البناء والنشر والتراجع',
@@ -281,7 +287,7 @@ const I18N = {
     cap2_d: 'إدارة SonarQube Enterprise والأمان المتقدم: SAST وSCA وكشف الأسرار وتحليل Taint وفحص PR وتراخيص المصدر المفتوح وSBOM.',
     cap2_o: '← دمج الأمان قبل الإطلاق للإنتاج',
     cap3_t: 'Kubernetes والحاويات',
-    cap3_d: 'أجهّز مجموعات AKS وEKS، وأنشر التطبيقات باستخدام Docker وHelm، وأدعم أحمال العمل على Kubernetes وOpenShift باستخدام NGINX Ingress والتحديثات التدريجية وفحوصات الصحة.',
+    cap3_d: 'أجهّز مجموعات AKS، وأنشر التطبيقات باستخدام Docker وHelm، وأدعم أحمال العمل على Kubernetes وOpenShift باستخدام NGINX Ingress والتحديثات التدريجية وفحوصات الصحة.',
     cap3_o: '← تشغيل حاويات موثوق وقابل للتوسّع',
     cap4_t: 'البنية التحتية ككود (IaC)',
     cap4_d: 'أجهّز بنية Azure وAWS باستخدام Terraform، وأدير التهيئة باستخدام Ansible، وأربط Azure Key Vault مع AKS باستخدام الهويات المُدارة وبرنامج Secrets Store CSI Driver.',
@@ -323,7 +329,7 @@ const I18N = {
     exp3_date: 'أغسطس 2023 — مايو 2024',
     exp3_role: 'مهندس منصات أول – مهندس سحابة أول',
     exp3_org: 'B.Tech / blabs',
-    exp3_b1: "أتمتّ إنشاء بنية Azure وAWS وإدارتها باستخدام Terraform، بما فيها عناقيد AKS وEKS.",
+    exp3_b1: 'أتمتّ إنشاء البنية التحتية وإدارتها على Azure وAWS باستخدام Terraform، بما في ذلك عناقيد AKS على Azure.',
     exp3_b2: "أدرت نشر التطبيقات على AKS وRed Hat OpenShift وطوّرت خطوط CI/CD باستخدام Jenkins لبيئات متعددة.",
     exp3_b3: "أدرت عناقيد Nutanix HCI عبر Prism، بما يشمل الحوسبة والتخزين والشبكات وسلامة العناقيد وحماية البيانات والتعافي من الكوارث بين المواقع.",
     exp3_b4: "أدرت Microsoft 365 وExchange Online وSharePoint وTeams وIntune مع تكامل هجين مع SCCM.",
@@ -359,9 +365,9 @@ const I18N = {
     p2_t: 'أتمتة CI/CD للتطبيقات والجوال وAKS',
     badge_seu: 'SEU',
     p2_d: 'أنشأت خطوط Azure DevOps لأحمال Kubernetes والأجهزة الافتراضية، وأتمتُّ بناء تطبيقات Flutter وتوقيعها ونشرها عبر ثلاثة متاجر. جهّزت AKS باستخدام Terraform وأتمتُّ تهيئة البيئات باستخدام Ansible وراقبت الأداء باستخدام Dynatrace.',
-    p3_t: 'Kubernetes متعددة السحابات وHCI هجين',
+    p3_t: 'البنية السحابية وKubernetes وHCI الهجين',
     badge_btech: 'B.Tech / blabs',
-    p3_d: 'أتمتة بنية Azure وAWS (AKS وEKS) عبر Terraform، وتشغيل Red Hat OpenShift، وإدارة Nutanix Prism HCI مع التعافي من الكوارث والمراقبة عبر Datadog.',
+    p3_d: 'استخدمت Terraform لتجهيز بنية Azure وAWS، بما فيها عناقيد AKS على Azure. أدرت نشر التطبيقات على Red Hat OpenShift وعناقيد Nutanix Prism HCI مع التعافي من الكوارث بين المواقع، وراقبت التوافر عبر Datadog.',
     p4_t: 'المحاكاة الافتراضية والنسخ الاحتياطي والشبكات',
     badge_ent: 'متعدد المواقع',
     p4_d: 'بناء وتشغيل مجموعات VMware vSphere/vCenter عالية التوفر، وحلول النسخ الاحتياطي Veeam وData Domain وQNAP، وجدران حماية FortiGate.',
@@ -371,8 +377,8 @@ const I18N = {
     st1_s: 'CCNA · MCSA · VCP',
     st2_t: 'البنية الهجينة',
     st2_s: 'NCA · NCP-MCI',
-    st3_t: 'السحابة المتعددة',
-    st3_s: 'AZ-104 · AWS · OCI',
+    st3_t: 'الشهادات السحابية',
+    st3_s: 'AZ-104 · AWS',
     st4_t: 'المعمارية وK8s',
     st4_s: 'AZ-305 · CKA',
     st5_t: 'DevSecOps',
@@ -445,6 +451,28 @@ if (menuBtn && navLinks) {
     });
   });
 }
+
+// Use the printable CV until the PDF is available on the static host.
+document.querySelectorAll('[data-i18n="download_cv"]').forEach((link) => {
+  link.addEventListener('click', async (event) => {
+    event.preventDefault();
+    try {
+      const response = await fetch(link.href, { cache: 'no-store' });
+      if (response.ok && response.headers.get('content-type')?.includes('application/pdf')) {
+        const url = URL.createObjectURL(await response.blob());
+        const download = document.createElement('a');
+        download.href = url;
+        download.download = link.getAttribute('href');
+        download.click();
+        setTimeout(() => URL.revokeObjectURL(url), 60000);
+        return;
+      }
+    } catch {
+      // Local previews can restrict fetch requests.
+    }
+    window.location.assign('cv.html');
+  });
+});
 
 document.getElementById('copyEmailBtn')?.addEventListener('click', async () => {
   const toast = document.getElementById('toast');
