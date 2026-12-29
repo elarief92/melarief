@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Elarief — Senior DevOps Engineer | Kubernetes, CI/CD &amp; Cloud Security</title>
+  <meta name="description" content="Senior DevOps, Cloud & DevSecOps Engineer in Riyadh, Saudi Arabia with 9+ years of experience in CI/CD, Jenkins Shared Libraries, Kubernetes (AKS/EKS/OpenShift), Terraform, Ansible, SonarQube Enterprise, and multi-cloud platforms." />
+  <meta property="og:title" content="Mohamed Elarief — Senior DevOps Engineer | Kubernetes, CI/CD &amp; Cloud Security" />
+  <meta property="og:description" content="9+ years building reliable, secure, and automated CI/CD, Kubernetes, and multi-cloud platforms across Azure, AWS, OCI, and enterprise infrastructure." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#020617" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to prevent flash
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Pixel sky -->
+  <div id="sky" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="nav-inner wrap">
+      <a href="#top" class="brand" aria-label="Mohamed Elarief home">
+        <span class="logo-box" aria-hidden="true">
+          <!-- 5x5 pixel mark (E) -->
+          <b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b>
+          <b class="on"></b><b></b><b></b><b></b><b></b>
+          <b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b></b>
+          <b class="on"></b><b></b><b></b><b></b><b></b>
+          <b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b><b class="on"></b>
+        </span>
+        <span class="brand-name" data-i18n="brand">ELARIEF</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#contact" data-i18n="nav_contact">contact</a>
+        <a href="#about" data-i18n="nav_about">impact &amp; about</a>
+        <a href="#skills" data-i18n="nav_skills">skills</a>
+        <a href="#experience" data-i18n="nav_exp">experience</a>
+        <a href="#certifications" data-i18n="nav_certs">certs</a>
+        <a href="#pipeline" data-i18n="nav_pipeline">how I ship</a>
+        <a href="#projects" data-i18n="nav_proj">projects</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">ع</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <rect x="7" y="1" width="2" height="2"/><rect x="7" y="13" width="2" height="2"/>
+            <rect x="1" y="7" width="2" height="2"/><rect x="13" y="7" width="2" height="2"/>
+            <rect x="3" y="3" width="2" height="2"/><rect x="11" y="3" width="2" height="2"/>
+            <rect x="3" y="11" width="2" height="2"/><rect x="11" y="11" width="2" height="2"/>
+            <rect x="5" y="5" width="6" height="6"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M6 2h2v2H6V2zm-2 2h2v2H4V4zM2 6h2v4H2V6zm2 4h2v2H4v-2zm2 2h4v2H6v-2zm4-2h2v2h-2v-2zm2-2h2v2h-2V8zm-2 0H8V6h2v2zM8 4h2v2H8V4z"/>
+          </svg>
+        </button>
+        <a href="cv.html" class="btn-cta-sm" data-i18n="nav_cv">View CV</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="top" class="hero">
+    <div class="wrap hero-grid">
+      <div class="avatar-col">
+        <div class="avatar-ring">
+          <div class="avatar-inner" id="avatarSlot">
+            <!-- To use a real photo, place Photo.jpg in this folder and set photoUrl in script.js -->
+            <svg viewBox="0 0 120 120" class="avatar-svg" role="img" aria-label="Mohamed Elarief pixel avatar">
+              <defs>
+                <linearGradient id="avBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#071a33"/>
+                  <stop offset="100%" stop-color="#0f2947"/>
+                </linearGradient>
+              </defs>
+              <rect width="120" height="120" fill="url(#avBg)"/>
+              <!-- subtle grid -->
+              <g stroke="rgba(45,212,191,0.12)" stroke-width="1">
+                <line x1="20" y1="0" x2="20" y2="120"/><line x1="40" y1="0" x2="40" y2="120"/>
+                <line x1="60" y1="0" x2="60" y2="120"/><line x1="80" y1="0" x2="80" y2="120"/>
+                <line x1="100" y1="0" x2="100" y2="120"/><line x1="0" y1="20" x2="120" y2="20"/>
+                <line x1="0" y1="40" x2="120" y2="40"/><line x1="0" y1="60" x2="120" y2="60"/>
+                <line x1="0" y1="80" x2="120" y2="80"/><line x1="0" y1="100" x2="120" y2="100"/>
+              </g>
+              <!-- Pixel monogram ME -->
+              <g fill="#2dd4bf">
+                <!-- M -->
+                <rect x="18" y="38" width="6" height="44"/>
+                <rect x="24" y="44" width="6" height="8"/>
+                <rect x="30" y="52" width="6" height="8"/>
+                <rect x="36" y="44" width="6" height="8"/>
+                <rect x="42" y="38" width="6" height="44"/>
+                <!-- E -->
+                <rect x="64" y="38" width="6" height="44"/>
+                <rect x="70" y="38" width="26" height="6"/>
+                <rect x="70" y="57" width="20" height="6"/>
+                <rect x="70" y="76" width="26" height="6"/>
+              </g>
+              <!-- Accent pixels -->
+              <rect x="96" y="24" width="6" height="6" fill="#38bdf8"/>
+              <rect x="20" y="92" width="6" height="6" fill="#a78bfa"/>
+              <rect x="86" y="94" width="6" height="6" fill="#34d399"/>
+              <rect x="52" y="22" width="6" height="6" fill="#f59e0b"/>
+            </svg>
+          </div>
+          <span class="status-badge">
+            <span class="dot"></span>
+            <span data-i18n="hero_status">open to opportunities</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="prompt" data-i18n="hero_prompt">&gt; hello, world. I'm</p>
+        <div class="pname" id="pname" aria-hidden="true"></div>
+        <p class="fullname" data-i18n="hero_fullname">Mohamed Shaaban Elarief</p>
+
+        <h1 class="role" data-i18n="headline">Senior DevOps Engineer | Kubernetes, CI/CD &amp; Cloud Security</h1>
+
+        <div class="quick-contact" id="contact">
+          <a href="tel:+966501672582" dir="ltr">+966 50 167 2582</a>
+          <a href="https://wa.me/966501672582?s=t" target="_blank" rel="noopener noreferrer" data-i18n="quick_whatsapp">WhatsApp ↗</a>
+          <a dir="ltr" href="mailto:Mohamed.elarief28@gmail.com">Mohamed.elarief28@gmail.com</a>
+        </div>
+
+        <p class="tag" data-i18n-html="hero_tag">I build <strong>reusable Jenkins pipelines</strong>, automate cloud infrastructure with Terraform and Ansible, and run production Kubernetes clusters on Azure and AWS.</p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta_work">view projects ↓</a>
+          <button type="button" class="btn btn-ghost" id="copyEmailBtn" data-i18n="ct_copy">copy email</button>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="social-links">
+          <a id="linkedinLink" href="mailto:Mohamed.elarief28@gmail.com" rel="noopener">linkedin ↗</a>
+          <a id="githubLink" href="mailto:Mohamed.elarief28@gmail.com" rel="noopener">github ↗</a>
+        </div>
+        <div class="chips" aria-label="Key areas">
+          <span class="chip"><i>☸</i> <span data-i18n="chip_k8s">kubernetes · aks · eks</span></span>
+          <span class="chip"><i>🛡</i> <span data-i18n="chip_sec">devsecops · sbom</span></span>
+          <span class="chip"><i>⚙</i> <span data-i18n="chip_cicd">ci/cd · shared libs</span></span>
+          <span class="chip"><i>☁</i> <span data-i18n="chip_cloud">azure · aws · oci</span></span>
+          <span class="chip"><i>📍</i> <span data-i18n="chip_loc">riyadh, ksa</span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pixel server-rack skyline & sailing packet -->
+    <div class="skyline" aria-hidden="true">
+      <div class="packet-ship"></div>
+      <div class="city" id="city"></div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to impact and about">▼</a>
+  </header>
+
+  <main>
+    <!-- 01. Impact & About -->
+    <section id="about">
+      <div class="wrap">
+        <div class="sec-title">
+          <span class="num">01.</span>
+          <h2 data-i18n="sec_about">impact &amp; about</h2>
+          <span class="bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="stats" id="work">
+          <div class="stat">
+            <div class="stat-val">9+</div>
+            <div class="stat-lbl" data-i18n="stat_1">years in IT, cloud &amp; DevOps</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">11</div>
+            <div class="stat-lbl" data-i18n="stat_2">industry certifications earned</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">4</div>
+            <div class="stat-lbl" data-i18n="stat_3">cloud platforms (Azure · AWS · OCI · GCP)</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">3</div>
+            <div class="stat-lbl" data-i18n="stat_4">K8s platforms (AKS · EKS · OpenShift)</div>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n-html="about_p1">I’m a <strong>Senior DevOps and Cloud Engineer</strong> based in Riyadh with <strong>9+ years in IT</strong>. I help development teams release software safely by giving them a consistent way to build, test, deploy and roll back changes.</p>
+            <p data-i18n-html="about_p2">At Tawuniya, I build <strong>Jenkins Shared Libraries</strong> for Java, .NET and Node.js applications. I integrate SonarQube into CI/CD pipelines so teams can catch exposed secrets and vulnerable dependencies before release and generate a software bill of materials (SBOM).</p>
+            <p data-i18n-html="about_p3">I use <strong>Terraform</strong> to provision Kubernetes clusters on Azure (AKS) and AWS (EKS), and <strong>Ansible</strong> to configure environments. My work also spans Red Hat OpenShift, Oracle Cloud and hybrid environments, drawing on my background in Linux, Windows and virtualization.</p>
+
+            <p data-i18n="ct_p">Open to Senior DevOps, Cloud, Platform &amp; DevSecOps roles in Riyadh or remote — and always happy to talk CI/CD, Kubernetes, and security automation.</p>
+
+            <div class="facts">
+              <div class="fact">
+                <span class="k" data-i18n="fact_role_k">ROLE</span>
+                <span class="v" data-i18n="fact_role_v">Senior DevOps · DevSecOps</span>
+              </div>
+              <div class="fact">
+                <span class="k" data-i18n="fact_focus_k">FOCUS</span>
+                <span class="v" data-i18n="fact_focus_v">CI/CD · IaC · Kubernetes</span>
+              </div>
+              <div class="fact">
+                <span class="k" data-i18n="fact_loc_k">BASED IN</span>
+                <span class="v" data-i18n="fact_loc_v">Riyadh, KSA (Transferable Iqama)</span>
+              </div>
+              <div class="fact">
+                <span class="k" data-i18n="fact_lang_k">LANGUAGES</span>
+                <span class="v" data-i18n="fact_lang_v">Arabic (Native) · English</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="term" role="region" aria-label="Interactive-style profile terminal">
+            <div class="term-head">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="term-title">elarief@platform: ~</span>
+              <span class="term-spacer"></span>
+            </div>
+            <div class="term-body">
+              <p class="t-cmd"><span class="t-ps">$</span> whoami</p>
+              <p class="t-out">mohamed.elarief — senior devops &amp; cloud engineer (9+ yrs)</p>
+
+              <p class="t-cmd"><span class="t-ps">$</span> kubectl get capabilities -A</p>
+              <pre class="t-table"><span class="t-hdr">DOMAIN        STACK                               STATUS</span>
+cicd          jenkins, shared-libs, azure-devops  <span class="t-ok">Ready</span>
+devsecops     sonarqube-ent, sast, sca, sbom      <span class="t-ok">Ready</span>
+iac           terraform, ansible, groovy, bash    <span class="t-ok">Ready</span>
+containers    k8s, aks, eks, openshift, docker    <span class="t-ok">Ready</span>
+cloud         azure, aws, oci, gcp                <span class="t-ok">Ready</span>
+observability datadog, dynatrace                  <span class="t-ok">Ready</span></pre>
+
+              <p class="t-cmd"><span class="t-ps">$</span> cat certs.summary</p>
+              <p class="t-out">11 active certs: <span class="t-sky">CKA</span> · <span class="t-teal">AZ-305</span> · <span class="t-teal">AZ-104</span> · <span class="t-amber">AWS CCP</span> · <span class="t-violet">OCI Architect</span> · <span class="t-ok">NCP-MCI</span> · VCP-DCV · CCNA</p>
+
+              <p class="t-cmd"><span class="t-ps">$</span> <span class="t-blink">█</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-ico c-teal" aria-hidden="true">⚙</div>
+            <h3 data-i18n="cap1_t">CI/CD &amp; Shared Libraries</h3>
+            <p data-i18n="cap1_d">Build reusable Jenkins pipelines and Azure DevOps workflows for web applications, APIs, Flutter apps, and VM workloads. Integrate Git, Bitbucket, Jira, and Nexus for release traceability.</p>
+            <div class="outcome" data-i18n="cap1_o">→ standardized build, deploy &amp; rollback workflows</div>
+          </article>
+
+          <article class="card">
+            <div class="card-ico c-sky" aria-hidden="true">🛡</div>
+            <h3 data-i18n="cap2_t">DevSecOps &amp; Quality Gates</h3>
+            <p data-i18n="cap2_d">SonarQube Enterprise &amp; Advanced Security administration: SAST, SCA, secrets detection, taint analysis, PR validation, license compliance, and SBOMs.</p>
+            <div class="outcome" data-i18n="cap2_o">→ security embedded before production release</div>
+          </article>
+
+          <article class="card">
+            <div class="card-ico c-violet" aria-hidden="true">⬡</div>
+            <h3 data-i18n="cap3_t">Kubernetes &amp; Containers</h3>
+            <p data-i18n="cap3_d">Provision AKS and EKS, deploy with Docker and Helm, and support workloads on Kubernetes and OpenShift. Use NGINX Ingress, rolling updates, and health probes to operate applications.</p>
+            <div class="outcome" data-i18n="cap3_o">→ reliable, portable container orchestration</div>
+          </article>
+
+          <article class="card">
+            <div class="card-ico c-amber" aria-hidden="true">⌘</div>
+            <h3 data-i18n="cap4_t">Infrastructure as Code</h3>
+            <p data-i18n="cap4_d">Provision Azure and AWS infrastructure with Terraform, manage configuration with Ansible, and integrate Azure Key Vault with AKS using managed identities and the Secrets Store CSI Driver.</p>
+            <div class="outcome" data-i18n="cap4_o">→ consistent, version-controlled environments</div>
+          </article>
+
+          <article class="card">
+            <div class="card-ico c-green" aria-hidden="true">◉</div>
+            <h3 data-i18n="cap5_t">Observability &amp; Operations</h3>
+            <p data-i18n="cap5_d">Monitor application performance and infrastructure health with Datadog and Dynatrace. Troubleshoot production deployments and automate Jenkins configuration backup and disaster recovery synchronization.</p>
+            <div class="outcome" data-i18n="cap5_o">→ proactive visibility across app &amp; infra layers</div>
+          </article>
+
+          <article class="card">
+            <div class="card-ico c-pink" aria-hidden="true">▣</div>
+            <h3 data-i18n="cap6_t">Enterprise &amp; Hybrid Systems</h3>
+            <p data-i18n="cap6_d">Deep foundation across webMethods, Tomcat, IIS, Nutanix HCI, VMware vSphere, Veeam DR, FortiGate, Active Directory, and M365.</p>
+            <div class="outcome" data-i18n="cap6_o">→ bridge between legacy enterprise &amp; cloud-native</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Technical Skills -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="sec-title">
+          <span class="num">02.</span>
+          <h2 data-i18n="sec_skills">technical skills</h2>
+          <span class="bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="sk1_t">CLOUD &amp; ORCHESTRATION</h3>
+            <div class="skill-icons">
+              <img src="https://skillicons.dev/icons?i=azure,aws,gcp,kubernetes,docker" alt="Azure, AWS, GCP, Kubernetes, Docker" loading="lazy" />
+            </div>
+            <div class="tags">
+              <span>Microsoft Azure</span><span>AWS</span><span>Oracle Cloud (OCI)</span><span>GCP</span>
+              <span>Azure VMs</span><span>Azure Container Registry</span><span>Azure Key Vault</span><span>Amazon S3</span>
+              <span>Kubernetes</span><span>AKS</span><span>EKS</span><span>Red Hat OpenShift</span><span>Docker</span><span>Helm</span><span>NGINX Ingress</span>
+              <span>HPA</span><span>PostgreSQL</span><span>Velero</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="sk2_t">CI/CD, IAC &amp; AUTOMATION</h3>
+            <div class="skill-icons">
+              <img src="https://skillicons.dev/icons?i=jenkins,azure,terraform,ansible,git,bash" alt="Jenkins, Azure DevOps, Terraform, Ansible, Git, Bash" loading="lazy" />
+            </div>
+            <div class="tags">
+              <span>Jenkins</span><span>Jenkins Shared Libraries</span><span>Azure DevOps Services / Server</span><span>Azure Boards</span>
+              <span>Git</span><span>Bitbucket</span><span>Jira</span><span>Nexus Repository</span>
+              <span>Terraform</span><span>Ansible</span><span>Groovy</span><span>PowerShell</span><span>Bash</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="sk3_t">DEVSECOPS &amp; OBSERVABILITY</h3>
+            <div class="skill-icons">
+              <img src="https://skillicons.dev/icons?i=datadog" alt="Datadog" loading="lazy" />
+            </div>
+            <div class="tags">
+              <span>SonarQube Enterprise</span><span>SonarQube Advanced Security</span>
+              <span>SAST</span><span>SCA</span><span>Quality Gates</span>
+              <span>Secrets Detection</span><span>Gitleaks</span><span>Taint Analysis</span><span>SBOM</span>
+              <span>Datadog</span><span>Dynatrace</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="sk4_t">PLATFORMS, VIRTUALIZATION &amp; ENTERPRISE</h3>
+            <div class="skill-icons">
+              <img src="https://skillicons.dev/icons?i=linux,windows,nginx,powershell" alt="Linux, Windows, Enterprise platforms" loading="lazy" />
+            </div>
+            <div class="tags">
+              <span>Software AG webMethods</span><span>Apache Tomcat</span><span>Microsoft IIS</span>
+              <span>Nutanix Prism / AHV</span><span>VMware vSphere</span><span>Hyper-V</span>
+              <span>Veeam</span><span>SAN/NAS</span><span>FortiGate</span>
+              <span>Active Directory</span><span>DNS / DHCP</span><span>Microsoft 365</span><span>Exchange Online</span><span>Intune</span><span>SCCM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Experience & Education -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="sec-title">
+          <span class="num">03.</span>
+          <h2 data-i18n="sec_exp">experience</h2>
+          <span class="bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="tl">
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp1_date">JAN 2026 — PRESENT</div>
+            <h3 data-i18n="exp1_role">Resident Consultant – DevOps Engineer</h3>
+            <div class="tl-org" data-i18n="exp1_org">Tawuniya · Riyadh, Saudi Arabia</div>
+            <ul>
+              <li data-i18n="exp1_b1">Design and maintain Jenkins CI/CD pipelines for Java, .NET, React, Next.js, Node.js, and Spring Boot applications.</li>
+              <li data-i18n="exp1_b2">Develop reusable Jenkins Shared Libraries to standardize build, test, security scanning, deployment, and rollback workflows.</li>
+              <li data-i18n="exp1_b3">Integrate Jenkins with Bitbucket, Jira, SonarQube, and Sonatype Nexus Repository; administer controllers and build agents.</li>
+              <li data-i18n="exp1_b4">Administer SonarQube Enterprise &amp; Advanced Security — Quality Gates, SAST, secrets detection, taint analysis, SCA, license compliance, and SBOM generation.</li>
+              <li data-i18n="exp1_b5">Automate Software AG webMethods package builds with Asset Build Environment and deploy with Deployer. Automate Apache Tomcat deployments and rollbacks across Linux and Windows.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp2_date">MAY 2024 — DEC 2025</div>
+            <h3 data-i18n="exp2_role">DevOps Engineer</h3>
+            <div class="tl-org" data-i18n="exp2_org">Saudi Electronic University (SEU) · Saudi Arabia</div>
+            <ul>
+              <li data-i18n="exp2_b1">Built Azure DevOps pipelines for containers, VMs, and Flutter apps, including signing and distribution to the Apple App Store, Google Play, and Huawei AppGallery.</li>
+              <li data-i18n="exp2_b2">Configured XML and inherited processes in Azure DevOps Server tailored to business workflows and governance.</li>
+              <li data-i18n="exp2_b3">Provisioned Azure infrastructure and AKS clusters using Terraform; automated configuration with Ansible.</li>
+              <li data-i18n="exp2_b4">Monitored APM and infrastructure health with Dynatrace, prepared operational reports, and administered Tomcat, IIS, and Linux servers.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp3_date">AUG 2023 — MAY 2024</div>
+            <h3 data-i18n="exp3_role">Senior Platform Engineer – Senior Cloud Engineer</h3>
+            <div class="tl-org" data-i18n="exp3_org">B.Tech / blabs</div>
+            <ul>
+              <li data-i18n="exp3_b1">Automated Azure &amp; AWS infrastructure provisioning with Terraform, including AKS and EKS clusters.</li>
+              <li data-i18n="exp3_b2">Managed application deployments across AKS and Red Hat OpenShift and developed Jenkins CI/CD pipelines.</li>
+              <li data-i18n="exp3_b3">Administered Nutanix HCI clusters via Prism (compute, storage, networking, health, data protection, cross-site DR).</li>
+              <li data-i18n="exp3_b4">Operated Microsoft 365, Intune &amp; hybrid SCCM, and monitored infrastructure &amp; site availability using Datadog.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp4_date">MAR 2022 — JUL 2023</div>
+            <h3 data-i18n="exp4_role">Senior System Administrator</h3>
+            <div class="tl-org" data-i18n="exp4_org">B.Tech / blabs</div>
+            <ul>
+              <li data-i18n="exp4_b1">Administered Nutanix HCI, Microsoft Azure resources, Hyper-V, and VMware vSphere virtualization environments.</li>
+              <li data-i18n="exp4_b2">Configured Dell EMC Data Domain &amp; QNAP backup repositories with Veeam Backup &amp; Replication for critical systems.</li>
+              <li data-i18n="exp4_b3">Managed Microsoft 365, Exchange Online, Active Directory, DNS, DHCP, SCCM, and RADIUS.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp5_date">DEC 2020 — FEB 2022</div>
+            <h3 data-i18n="exp5_role">IT System Administrator</h3>
+            <div class="tl-org" data-i18n="exp5_org">AlRabat Business Group</div>
+            <ul>
+              <li data-i18n="exp5_b1">Administered VMware vSphere &amp; vCenter (DRS, HA, Fault Tolerance), AD, DNS, DHCP, WSUS, and WDS.</li>
+              <li data-i18n="exp5_b2">Managed FortiGate firewalls (HQ &amp; call center), Veeam/QNAP backups, and passive network infrastructure at The Yard Mall.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="exp6_date">MAY 2017 — NOV 2020</div>
+            <h3 data-i18n="exp6_role">IT Specialist</h3>
+            <div class="tl-org" data-i18n="exp6_org">AIC Steel</div>
+            <ul>
+              <li data-i18n="exp6_b1">Administered Active Directory, Exchange Server, Hyper-V, SCCM, FortiGate firewalls, Cisco APs, Acronis backup, and QNAP storage.</li>
+            </ul>
+          </article>
+
+          <article class="tl-item edu">
+            <span class="tl-node edu-node" aria-hidden="true"></span>
+            <div class="tl-date" data-i18n="edu_date">2009 — 2013 · EDUCATION</div>
+            <h3 data-i18n="edu_role">B.Sc. Computers and Information — Information Technology</h3>
+            <div class="tl-org" data-i18n="edu_org">Menoufia University · Egypt</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Certifications -->
+    <section id="certifications">
+      <div class="wrap">
+        <div class="sec-title">
+          <span class="num">04.</span>
+          <h2 data-i18n="sec_certs">certifications</h2>
+          <span class="bar" aria-hidden="true"></span>
+        </div>
+
+        <!-- 5-Step Progression Track -->
+        <div class="road" aria-label="Career certification progression">
+          <div class="step" style="--c: var(--sky)">
+            <div class="step-box">01</div>
+            <h4 data-i18n="st1_t">Foundations</h4>
+            <p data-i18n="st1_s">CCNA · MCSA · VCP</p>
+          </div>
+          <div class="step" style="--c: var(--violet)">
+            <div class="step-box">02</div>
+            <h4 data-i18n="st2_t">Hybrid &amp; HCI</h4>
+            <p data-i18n="st2_s">NCA · NCP-MCI</p>
+          </div>
+          <div class="step" style="--c: var(--amber)">
+            <div class="step-box">03</div>
+            <h4 data-i18n="st3_t">Multi-Cloud</h4>
+            <p data-i18n="st3_s">AZ-104 · AWS · OCI</p>
+          </div>
+          <div class="step" style="--c: var(--green)">
+            <div class="step-box">04</div>
+            <h4 data-i18n="st4_t">Architecture &amp; K8s</h4>
+            <p data-i18n="st4_s">AZ-305 · CKA</p>
+          </div>
+          <div class="step now" style="--c: var(--teal)">
+            <div class="step-box">05</div>
+            <h4 data-i18n="st5_t">DevSecOps</h4>
+            <p data-i18n="st5_s">SAST · SCA · SBOM</p>
+          </div>
+        </div>
+        <div class="road-cap" data-i18n="road_cap">systems admin → cloud &amp; platform engineer → senior devops &amp; devsecops</div>
+
+        <!-- Complete 11-Certification Grid -->
+        <div class="cert-grid">
+          <div class="cert-card highlight"><span class="cert-issuer">CNCF</span><strong>Certified Kubernetes Administrator</strong><code>CKA</code></div>
+          <div class="cert-card highlight"><span class="cert-issuer">MICROSOFT</span><strong>Azure Solutions Architect Expert</strong><code>AZ-305</code></div>
+          <div class="cert-card"><span class="cert-issuer">MICROSOFT</span><strong>Azure Administrator Associate</strong><code>AZ-104</code></div>
+          <div class="cert-card"><span class="cert-issuer">AWS</span><strong>AWS Certified Cloud Practitioner</strong><code>CLF</code></div>
+          <div class="cert-card"><span class="cert-issuer">ORACLE</span><strong>OCI Cloud Architect Associate</strong><code>1Z0-1072-25</code></div>
+          <div class="cert-card"><span class="cert-issuer">ORACLE</span><strong>OCI Foundations Associate</strong><code>1Z0-1085-25</code></div>
+          <div class="cert-card"><span class="cert-issuer">NUTANIX</span><strong>Multicloud Infrastructure Professional</strong><code>NCP-MCI</code></div>
+          <div class="cert-card"><span class="cert-issuer">NUTANIX</span><strong>Nutanix Certified Associate</strong><code>NCA</code></div>
+          <div class="cert-card"><span class="cert-issuer">VMWARE</span><strong>Data Center Virtualization</strong><code>VCP-DCV</code></div>
+          <div class="cert-card"><span class="cert-issuer">MICROSOFT</span><strong>Certified Solutions Associate</strong><code>MCSA</code></div>
+          <div class="cert-card"><span class="cert-issuer">CISCO</span><strong>Certified Network Associate</strong><code>CCNA</code></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap" id="pipeline">
+      <!-- Animated DevSecOps Pipeline Strip -->
+      <div class="pipe" role="group" aria-labelledby="pipeline-title">
+        <div id="pipeline-title" class="pipe-hdr" data-i18n="pipe_hdr">HOW I SHIP · SECURE &amp; AUTOMATED END-TO-END</div>
+        <div class="pipe-track">
+          <div class="stage" style="--sc: var(--muted)">COMMIT</div>
+          <div class="pipe-dots"></div>
+          <div class="stage" style="--sc: var(--sky)">BUILD</div>
+          <div class="pipe-dots"></div>
+          <div class="stage" style="--sc: var(--violet)">SAST / SCA</div>
+          <div class="pipe-dots"></div>
+          <div class="stage" style="--sc: var(--amber)">QUALITY GATE</div>
+          <div class="pipe-dots"></div>
+          <div class="stage" style="--sc: var(--green)">DEPLOY</div>
+          <div class="pipe-dots"></div>
+          <div class="stage" style="--sc: var(--teal)">OBSERVE</div>
+          <div class="pipe-packet" aria-hidden="true"></div>
+        </div>
+        <div class="pipe-ftr" dir="ltr" data-i18n="pipe_ftr">code → nexus → sbom → dev → staging → prod</div>
+      </div>
+    </div>
+
+    <!-- 05. Selected Projects -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="sec-title">
+          <span class="num">05.</span>
+          <h2 data-i18n="sec_proj">selected projects</h2>
+          <span class="bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="projects">
+          <article class="proj">
+            <div class="shot shot-devsecops" aria-hidden="true">
+              <div class="mini-window">
+                <div class="mw-bar"><span></span><span></span><span></span><em>Jenkinsfile · shared-lib</em></div>
+                <div class="mw-grid">
+                  <div class="mw-box ok">BUILD<br/><small>java/.net/js</small></div>
+                  <div class="mw-arrow">→</div>
+                  <div class="mw-box sec">SONAR<br/><small>SAST · SCA</small></div>
+                  <div class="mw-arrow">→</div>
+                  <div class="mw-box sbom">NEXUS<br/><small>SBOM + gate</small></div>
+                </div>
+                <div class="mw-bars">
+                  <i style="width:92%; background:var(--green)"></i>
+                  <i style="width:76%; background:var(--teal)"></i>
+                  <i style="width:58%; background:var(--sky)"></i>
+                </div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>
+                <span data-i18n="p1_t">Reusable Jenkins DevSecOps Platform</span>
+                <span class="badge-case" data-i18n="badge_prod">Tawuniya</span>
+              </h3>
+              <p data-i18n="p1_d">I built a shared Jenkins library so Java, .NET, and JavaScript teams could use the same build, test, and deployment steps. I integrated SonarQube Enterprise security checks and automated rollbacks for Apache Tomcat on Linux and Windows.</p>
+              <div class="tags">
+                <span>Jenkins Shared Libs</span><span>SonarQube Enterprise</span><span>SAST / SCA / SBOM</span><span>Nexus</span><span>WebMethods</span><span>Apache Tomcat</span>
+              </div>
+              <div class="proj-meta" data-i18n="proj_meta_req">production initiative · architecture walkthrough on request</div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <div class="shot shot-aks" aria-hidden="true">
+              <div class="mini-topo">
+                <div class="node n-top">Terraform IaC</div>
+                <div class="topo-lines"><i></i><i></i><i></i></div>
+                <div class="node-row">
+                  <div class="node n-az">AKS</div>
+                  <div class="node n-mob">iOS / Android</div>
+                  <div class="node n-vm">VMs / IIS</div>
+                </div>
+                <div class="topo-foot">Dynatrace APM · Ansible Config</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>
+                <span data-i18n="p2_t">Mobile CI/CD for Three App Stores &amp; AKS Automation</span>
+                <span class="badge-case" data-i18n="badge_seu">SEU</span>
+              </h3>
+              <p data-i18n="p2_d">I automated Flutter builds, signing, and publishing to the Apple App Store, Google Play, and Huawei AppGallery. I also provisioned AKS with Terraform and configured environments with Ansible.</p>
+              <div class="tags">
+                <span>Azure DevOps</span><span>Terraform</span><span>AKS</span><span>Ansible</span><span>Dynatrace</span><span>Mobile CI/CD</span>
+              </div>
+              <div class="proj-meta" data-i18n="proj_meta_req">production initiative · architecture walkthrough on request</div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <div class="shot shot-multicloud" aria-hidden="true">
+              <div class="mini-cloud">
+                <div class="mc-row">
+                  <span class="mc-pill az">Azure · AKS</span>
+                  <span class="mc-pill aw">AWS · EKS</span>
+                  <span class="mc-pill oc">OpenShift</span>
+                </div>
+                <div class="mc-divider">▲ Terraform + Jenkins + Datadog ▲</div>
+                <div class="mc-hci">Nutanix Prism HCI · Cross-Site DR</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>
+                <span data-i18n="p3_t">Multi-Cloud Kubernetes &amp; Hybrid HCI</span>
+                <span class="badge-case" data-i18n="badge_btech">B.Tech / blabs</span>
+              </h3>
+              <p data-i18n="p3_d">Automated Azure &amp; AWS provisioning (AKS &amp; EKS) using Terraform, operated Red Hat OpenShift app deployments, administered Nutanix Prism HCI clusters with cross-site disaster recovery, and tracked availability via Datadog.</p>
+              <div class="tags">
+                <span>Azure</span><span>AWS</span><span>AKS / EKS</span><span>OpenShift</span><span>Terraform</span><span>Nutanix HCI</span><span>Datadog</span>
+              </div>
+              <div class="proj-meta" data-i18n="proj_meta_req">production initiative · architecture walkthrough on request</div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <div class="shot shot-infra" aria-hidden="true">
+              <div class="mini-rack-scene">
+                <div class="mr"><i></i><i></i><i></i></div>
+                <div class="mr"><i></i><i></i><i></i></div>
+                <div class="mr"><i></i><i></i><i></i></div>
+                <div class="mr-caption">HA · DRS · FT · FortiGate · Veeam DR</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <h3>
+                <span data-i18n="p4_t">Enterprise Virtualization, Backup &amp; Network Core</span>
+                <span class="badge-case" data-i18n="badge_ent">Multi-Site</span>
+              </h3>
+              <p data-i18n="p4_d">Engineered resilient VMware vSphere/vCenter clusters (HA, DRS, Fault Tolerance), Dell EMC Data Domain &amp; QNAP storage backed by Veeam, FortiGate firewalls across HQ/call centers, and passive network connectivity.</p>
+              <div class="tags">
+                <span>VMware vSphere</span><span>Hyper-V</span><span>Veeam</span><span>Data Domain</span><span>FortiGate</span><span>Active Directory</span>
+              </div>
+              <div class="proj-meta" data-i18n="proj_meta_req">production initiative · architecture walkthrough on request</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Animated Pixel Wave Divider -->
+  <div class="wave-divider" id="waveDivider" aria-hidden="true"></div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Mohamed Shaaban Elarief · <span data-i18n="ft_built">built with pixels &amp; yaml</span> · “<span data-i18n="ft_motto">automate cleanly, secure early</span>”</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
