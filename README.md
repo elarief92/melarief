@@ -1,35 +1,20 @@
-# Mohamed Shaaban Elarief — Portfolio Website
+# Mohamed Elarief | Senior DevOps Engineer
 
-A lightweight, zero-framework single-page portfolio inspired by a retro pixel-art + terminal/DevOps aesthetic. Supports **Dark / Light mode**, **English / Arabic (RTL)** switching, responsive mobile navigation, animated DevSecOps pipeline visuals, and reduced-motion accessibility.
+This repository contains my portfolio and CV. My work focuses on cloud infrastructure, Kubernetes, and DevSecOps.
 
-## Quick Customization
+## Portfolio and CV
 
-Open `script.js` and edit `PROFILE_CONFIG` at the top of the file:
+- [Portfolio](index.html) — Explore selected projects, technical skills, experience, and certifications. The **How I Ship** diagram shows the delivery pipeline from code commit through deployment and monitoring.
+- [English CV](cv.html) — Review my experience, skills, certifications, and education. Select **Print / Save PDF** to open the browser’s print dialog.
 
-```js
-const PROFILE_CONFIG = {
-  email: 'Mohamed.elarief28@gmail.com',
-  linkedinUrl: 'https://www.linkedin.com/in/your-handle/', // paste your exact LinkedIn URL
-  githubUrl: 'https://github.com/your-username',            // optional
-  photoUrl: 'Photo.jpg'                                    // optional headshot placed in this folder
-};
+The portfolio supports English and Arabic, right-to-left layouts, and light and dark themes.
+
+## Local preview
+
+Open `index.html` in a browser, or run the following command from the repository root with Python 3 installed.
+
+```sh
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
-Leaving `linkedinUrl`, `githubUrl`, or `photoUrl` empty gracefully hides the unused link or displays the pixel-art `ME` avatar.
-
-## Preview Locally
-
-Double-click `index.html` or run a local static server:
-
-```powershell
-python -m http.server 8080
-```
-
-Then open `http://localhost:8080`.
-
-## Deploy to GitHub Pages
-
-1. Create a public repo named `<your-username>.github.io` (or any repo name).
-2. Push `index.html`, `styles.css`, `script.js`, and `Photo.jpg` to `main`.
-3. In GitHub: **Settings → Pages → Build and deployment → Deploy from branch (`main`, `/ (root)`)**.
-4. Your portfolio goes live in ~1 minute at `https://<your-username>.github.io/`.
+Open the [portfolio](http://127.0.0.1:8080/) or the [CV](http://127.0.0.1:8080/cv.html) in your browser.
