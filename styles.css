@@ -528,6 +528,11 @@ html[lang="ar"] .pipe-hdr { letter-spacing: 0; font-size: 13px; }
 html[lang="ar"] .skill-card h3 { letter-spacing: 0; font-size: 14px; }
 .skill-icons { margin-bottom: 16px; min-height: 40px; }
 .skill-icons img { height: 40px; width: auto; max-width: 100%; }
+.security-icons { display: flex; flex-wrap: wrap; gap: 8px; }
+.security-icons img {
+  width: 40px; padding: 5px; object-fit: contain;
+  background: #fff; border-radius: 9px;
+}
 
 .tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .tags span {
