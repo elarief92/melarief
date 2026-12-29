@@ -4,7 +4,6 @@
 const PROFILE_CONFIG = {
   email: 'Mohamed.elarief28@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/mshaabanelarief/',
-  githubUrl: 'https://github.com/elarief92',
   photoUrl: 'Photo.jpg'
 };
 
@@ -27,18 +26,6 @@ const PROFILE_CONFIG = {
       li.style.display = 'none';
       if (li.nextElementSibling && li.nextElementSibling.tagName === 'SPAN') {
         li.nextElementSibling.style.display = 'none';
-      }
-    }
-  }
-  const gh = document.getElementById('githubLink');
-  if (gh) {
-    if (PROFILE_CONFIG.githubUrl) {
-      gh.href = PROFILE_CONFIG.githubUrl;
-      gh.target = '_blank';
-    } else {
-      gh.style.display = 'none';
-      if (gh.nextElementSibling && gh.nextElementSibling.tagName === 'SPAN') {
-        gh.nextElementSibling.style.display = 'none';
       }
     }
   }
